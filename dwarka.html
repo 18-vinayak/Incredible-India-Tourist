@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dwarka, Gujarat - Incredible India</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding-top: 90px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  padding: 10px 30px;
+  background-color: rgba(0, 0, 0, 0.3);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  backdrop-filter: blur(6px);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+  width: 60px;
+  margin-right: 15px;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+}
+
+a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar-nav .nav-link {
+  color: white !important;
+  font-size: 18px;
+  margin-left: 20px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  text-shadow: 2px 2px 5px black;
+  transform: scale(1.05);
+}
+
+/* SLIDER */
+.slider-container {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  height: 700px;
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  display: none;
+  object-fit: cover;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  display: block;
+}
+
+/* CONTENT BOX */
+.content-box {
+  max-width: 900px;
+  background: white;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+h2 {
+  color: black;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+p, li {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+ul {
+  margin-left: 20px;
+}
+
+/* FOOTER */
+footer {
+  background: linear-gradient(90deg, #0d1b2a, #1b263b, #0d1b2a);
+  color: white;
+  padding: 40px 0 20px 0;
+  text-align: center;
+}
+
+footer a {
+  color: #d1d1d1;
+  text-decoration: none;
+}
+footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffd700;
+  transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 22px;
+    margin-top: 10px;
+  }
+  .logo {
+    height: 45px;
+  }
+  .slider-container {
+    height: 400px;
+  }
+  p, li {
+    font-size: 15px;
+  }
+}
+  </style>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <div class="header">
+    <div class="left">
+      <img src="Destinations/Photos/logo.jpg" alt="Logo" class="logo" />
+      <h1 class="title">Incredible India</h1>
+    </div>
+
+    <nav class="navbar navbar-expand-md bg-transparent">
+      <div class="container-fluid justify-content-end">
+        <button class="navbar-toggler text-white border-white" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="destination.html">Destination</a></li>
+            <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <!-- SLIDER -->
+  <div class="slider-container">
+    <img src="Destinations/Photos/des/Dwarka/1.jpg" class="slide active" />
+    <img src="Destinations/Photos/des/Dwarka/2.jpg" class="slide" />
+    <img src="Destinations/Photos/des/Dwarka/3.jpg" class="slide" />
+    <img src="Destinations/Photos/des/Dwarka/4.jpg" class="slide" />
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content-box">
+    <h2>Dwarka, Gujarat</h2>
+    <hr>
+    <p>
+      Dwarka, one of the seven most ancient religious cities in India, is located on the western tip of Gujarat’s Saurashtra Peninsula. Known as the “Kingdom of Lord Krishna,” this sacred city is believed to have been his capital. The name Dwarka literally means "Gateway to Heaven," and it truly feels like one.
+    </p>
+    <p>
+      The Dwarkadhish Temple, also known as Jagat Mandir, stands proudly on the banks of the Gomti River. Built over 2,500 years ago, its stunning architecture and devotional atmosphere attract thousands of pilgrims daily.
+    </p>
+    <p>
+      Beyond spirituality, Dwarka offers calm beaches, scenic sunsets, and a peaceful environment. Nearby Beyt Dwarka Island, accessible by ferry, provides pristine views of the Arabian Sea and a glimpse into Krishna’s life stories.
+    </p><hr>
+
+    <h4 class="mt-4">📅 Best Time to Visit</h4>
+    <ul>
+      <li><strong>October to March:</strong> Pleasant weather for temple visits and sightseeing.</li>
+      <li><strong>Janmashtami (Aug–Sep):</strong> The grand celebration of Lord Krishna’s birth adds a festive charm.</li>
+    </ul>
+
+    <h4 class="mt-4">🕒 Ideal Duration</h4>
+    <ul>
+      <li>2 to 3 days are perfect to explore Dwarka and nearby Beyt Dwarka Island.</li>
+    </ul>
+
+    <h4 class="mt-4">💰 Average Budget (per person)</h4>
+    <ul>
+      <li><strong>Low Budget:</strong> ₹2,000 – ₹3,000/day (local stay, veg meals, temple visits)</li>
+      <li><strong>Mid Range:</strong> ₹3,500 – ₹6,000/day (comfortable hotels, sightseeing, ferry rides)</li>
+      <li><strong>Luxury:</strong> ₹7,000+ (beach resorts and guided tours)</li>
+    </ul>
+
+    <h4 class="mt-4">🌅 Main Attractions</h4>
+    <ul>
+      <li>Dwarkadhish Temple (Jagat Mandir)</li>
+      <li>Rukmini Devi Temple</li>
+      <li>Beyt Dwarka Island</li>
+      <li>Gomti Ghat & Dwarka Beach</li>
+      <li>Nageshwar Jyotirlinga Temple</li>
+      <li>Sudama Setu Bridge</li>
+    </ul>
+
+    <h4 class="mt-4">🎯 Things to Do</h4>
+    <ul>
+      <li>Attend the morning or evening Aarti at Dwarkadhish Temple.</li>
+      <li>Take a ferry to Beyt Dwarka for a spiritual and scenic ride.</li>
+      <li>Relax at Dwarka Beach and enjoy the sunset.</li>
+      <li>Explore local markets for conch shells and handicrafts.</li>
+    </ul>
+
+    <h4 class="mt-4">🚗 How to Reach</h4>
+    <ul>
+      <li><strong>By Air:</strong> Nearest airport is Jamnagar (about 130 km away).</li>
+      <li><strong>By Train:</strong> Dwarka Railway Station connects with major cities like Ahmedabad and Rajkot.</li>
+      <li><strong>By Road:</strong> Regular buses and taxis operate from major towns of Gujarat.</li>
+    </ul>
+
+    <h4 class="mt-4">💡 Travel Tips</h4>
+    <ul>
+      <li>Dress modestly while visiting temples.</li>
+      <li>Carry cash, as digital payments may not work at smaller shops.</li>
+      <li>Early mornings are best for visiting the temple to avoid crowds.</li>
+      <li>Keep sunscreen and a hat for beach visits.</li>
+    </ul>
+  </div>
+
+  <script>
+    // SLIDER SCRIPT
+    let slides = document.querySelectorAll('.slide');
+    let idx = 0;
+    let speed = 3000;
+    setInterval(() => {
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      idx = (idx + 1) % slides.length;
+    }, speed);
+  </script>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-4 mb-4">
+          <h5>About Incredible India</h5>
+          <p>Explore India’s timeless beauty — from majestic temples to serene beaches. Discover your next unforgettable journey.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="destination.html">Destinations</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Follow Us</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-light" />
+      <p class="mb-0">&copy; 2025 Incredible India | Designed with ❤️ by Vinayak Lakhtariya</p>
+    </div>
+  </footer>
+</body>
+</html>

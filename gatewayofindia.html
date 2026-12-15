@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Place Info Template</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  height: auto;
+object-fit: cover;
+
+}
+
+body {
+  padding-top: 90px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  padding: 10px 30px;
+  background-color: rgba(0, 0, 0, 0.3);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  backdrop-filter: blur(6px);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+  width: 60px;
+  margin-right: 15px;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+}
+
+a {
+      color: rgb(255, 255, 255);
+      text-decoration: none;
+    }
+
+.title {
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar-nav .nav-link {
+  color: white !important;
+  font-size: 18px;
+  margin-left: 20px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  text-shadow: 2px 2px 5px black;
+  transform: scale(1.05);
+}
+
+/* ✅ SLIDER SECTION */
+.slider-container {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.slide {
+  width: 100%;
+  height: auto;  /* ✅ auto-adjusts to image aspect ratio */
+  display: none;
+  object-fit: cover;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slider-container { height: 800px; }
+.slide { height: 100%; object-fit: cover; }
+
+
+/* ✅ If you want fixed height instead (uncomment below) */
+/*
+.slider-container {
+  height: 500px;
+}
+.slide {
+  height: 100%;
+  object-fit: cover;
+}
+*/
+
+.content-box {
+  max-width: 900px;
+  background: white;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+h2 {
+  color: black;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+@media(max-width:600px) {
+  h2 { font-size: 22px; }
+  p { font-size: 15px; }
+}
+
+footer {
+      background: linear-gradient(90deg, #0d1b2a, #1b263b, #0d1b2a);
+      color: white;
+      padding: 40px 0 20px 0;
+      text-align: center;
+    }
+
+    footer h5 {
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    footer a {
+      color: #d1d1d1;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .social-icons a {
+      color: white;
+      font-size: 20px;
+      margin: 0 10px;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #ffd700;
+      transform: scale(1.2);
+    }
+
+    @media (max-width: 768px) {
+      .title {
+        font-size: 22px;
+        margin-top: 10px;
+      }
+
+      .logo {
+        height: 45px;
+      }
+
+      .overlay {
+        font-size: 18px;
+        padding: 8px 12px;
+        bottom: 20px;
+        left: 20px;
+      }
+
+      .carousel-item img {
+        height: 70vh;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <div class="left">
+      <img src="Destinations/Photos/logo.jpg" alt="Logo" class="logo" />
+      <h1 class="title">Incredible India</h1>
+    </div>
+
+    <nav class="navbar navbar-expand-md bg-transparent">
+      <div class="container-fluid justify-content-end">
+        <button class="navbar-toggler text-white border-white" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="destination.html">Destination</a></li>
+            <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <div class="slider-container">
+    <img src="Destinations/Photos/des/Gatewayofindia/1.jpg" class="slide active" />
+    <img src="Destinations/Photos/des/Gatewayofindia/2.jpg" class="slide" />
+    <img src="Destinations/Photos/des/Gatewayofindia/3.jpg" class="slide" />
+    <img src="Destinations/Photos/des/Gatewayofindia/4.jpg" class="slide" />
+  </div>
+
+  <div class="content-box">
+  <h2>Gateway of India, Mumbai</h2>
+  <hr>
+
+  <p>
+    The Gateway of India, one of Mumbai’s most iconic monuments, stands proudly on the Apollo Bunder waterfront overlooking the Arabian Sea. Built in 1924, this magnificent basalt arch commemorated the visit of King George V and Queen Mary to India in 1911. It is a fusion of Indo-Saracenic, Islamic, and Hindu architectural styles and has since become a symbol of the city’s cultural and colonial history.
+  </p>
+
+  <p>
+    The monument stands 26 meters high and was the ceremonial entry point for British viceroys arriving by sea. Today, it serves as a gathering place for locals and tourists alike. Facing the grand Taj Mahal Palace Hotel, the area around the Gateway buzzes with photographers, street vendors, and boat operators offering rides to nearby attractions like Elephanta Caves and Alibaug.
+  </p>
+
+  <p>
+    Whether it’s admiring the sunrise over the Arabian Sea, taking a ferry to explore the islands, or simply enjoying the cool evening breeze, the Gateway of India offers an unforgettable experience that captures the essence of Mumbai’s charm and spirit.
+  </p>
+
+  <hr>
+  <h3>Visitor Information</h3>
+  <ul style="font-size:17px; line-height:1.8;">
+    <li><strong>📍 Location:</strong> Apollo Bunder, Colaba, Mumbai, Maharashtra, India</li>
+    <li><strong>🗓️ Best Time to Visit:</strong> November to February (pleasant winter weather, ideal for sightseeing)</li>
+    <li><strong>☀️ Summer Visit:</strong> March to May — hot and humid, recommended early morning or evening visits</li>
+    <li><strong>🌧️ Monsoon Visit:</strong> June to September — dramatic sea views but heavy rains possible</li>
+    <li><strong>🕒 Visiting Hours:</strong> Open 24 hours daily; early morning and evening are most scenic</li>
+    <li><strong>💰 Entry Fee:</strong> Free entry (Ferry rides ₹80–₹200 depending on destination)</li>
+    <li><strong>⏰ Average Visit Duration:</strong> 1 to 2 hours (or more if taking a ferry ride)</li>
+    <li><strong>💸 Approx. Budget:</strong> ₹300–₹700 per person (snacks, local transport & ferry)</li>
+    <li><strong>🚗 How to Reach:</strong>
+      <ul>
+        <li><b>By Air:</b> Chhatrapati Shivaji Maharaj International Airport (25 km from site)</li>
+        <li><b>By Train:</b> Nearest station – Churchgate or Chhatrapati Shivaji Maharaj Terminus (CSMT)</li>
+        <li><b>By Road:</b> Easily accessible by taxi, bus, or auto from anywhere in Mumbai</li>
+      </ul>
+    </li>
+    <li><strong>🧭 Nearby Attractions:</strong> Taj Mahal Palace Hotel, Colaba Causeway Market, Marine Drive, Elephanta Caves, Chhatrapati Shivaji Maharaj Museum</li>
+    <li><strong>🍲 Food Nearby:</strong> Leopold Café, Café Mondegar, Bademiya, The Table (fine dining), and street snacks along Colaba Causeway</li>
+    <li><strong>🎁 Shopping:</strong> Colaba Causeway (famous for jewelry, clothes, handicrafts, souvenirs)</li>
+    <li><strong>🚢 Ferry Services:</strong> Elephanta Caves (₹180–₹250 round trip, 1-hour ride)</li>
+    <li><strong>📷 Photography Tips:</strong> Best during sunrise or sunset; capture the monument with the Taj Hotel in the background</li>
+  </ul>
+
+  <hr>
+  <h3>Travel Tips</h3>
+  <ul style="font-size:17px; line-height:1.8;">
+    <li>Visit early morning (6–8 AM) for less crowd and beautiful sunrise views.</li>
+    <li>Evening visits offer great lighting for photography and cool sea breezes.</li>
+    <li>Carry a water bottle, sunscreen, and hat, especially in summer.</li>
+    <li>Beware of touts offering overpriced ferry or guide services; use authorized counters only.</li>
+    <li>Combine your visit with a walk at Marine Drive or shopping at Colaba Causeway.</li>
+  </ul>
+</div>
+
+
+
+  <script>
+    let slides = document.querySelectorAll('.slide');
+    let idx = 0;
+    let speed = 3000;
+
+    setInterval(() => {
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      idx = (idx + 1) % slides.length;
+    }, speed);
+  </script>
+
+  <!-- 🌟 FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-4 mb-4">
+          <h5>About Incredible India</h5>
+          <p>Explore the diverse culture, heritage, and natural beauty of India. From mountains to beaches, India has it
+            all waiting for you to discover!</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="destination.html">Destinations</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Follow Us</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-light" />
+      <p class="mb-0">&copy; 2025 Incredible India | Designed with ❤️ by Vinayak Lakhtariya</p>
+    </div>
+  </footer>
+
+  <!-- 🔼 SCROLL-TO-TOP BUTTON -->
+  <button id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+  <style>
+    /* 🔼 SCROLL BUTTON STYLING */
+    #scrollTopBtn {
+      display: none;
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 999;
+      background-color: #ffb703;
+      color: white;
+      border: none;
+      outline: none;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      font-size: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    #scrollTopBtn:hover {
+      background-color: #fb8500;
+      transform: scale(1.1);
+    }
+
+    footer {
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+
+  <script>
+    // 🔼 Show button when user scrolls down
+    window.onscroll = function () {
+      const btn = document.getElementById("scrollTopBtn");
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+
+    // 🔼 Smooth scroll to top
+    document.getElementById("scrollTopBtn").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>

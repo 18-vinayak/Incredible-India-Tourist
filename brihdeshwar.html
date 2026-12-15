@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Place Info Template</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  height: auto;
+object-fit: cover;
+
+}
+
+body {
+  padding-top: 90px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  padding: 10px 30px;
+  background-color: rgba(0, 0, 0, 0.3);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  backdrop-filter: blur(6px);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+  width: 60px;
+  margin-right: 15px;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+}
+
+a {
+      color: rgb(255, 255, 255);
+      text-decoration: none;
+    }
+
+.title {
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar-nav .nav-link {
+  color: white !important;
+  font-size: 18px;
+  margin-left: 20px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  text-shadow: 2px 2px 5px black;
+  transform: scale(1.05);
+}
+
+/* ✅ SLIDER SECTION */
+.slider-container {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.slide {
+  width: 100%;
+  height: auto;  /* ✅ auto-adjusts to image aspect ratio */
+  display: none;
+  object-fit: cover;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slider-container { height: 800px; }
+.slide { height: 100%; object-fit: cover; }
+
+
+/* ✅ If you want fixed height instead (uncomment below) */
+/*
+.slider-container {
+  height: 500px;
+}
+.slide {
+  height: 100%;
+  object-fit: cover;
+}
+*/
+
+.content-box {
+  max-width: 900px;
+  background: white;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+h2 {
+  color: black;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+@media(max-width:600px) {
+  h2 { font-size: 22px; }
+  p { font-size: 15px; }
+}
+
+footer {
+      background: linear-gradient(90deg, #0d1b2a, #1b263b, #0d1b2a);
+      color: white;
+      padding: 40px 0 20px 0;
+      text-align: center;
+    }
+
+    footer h5 {
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    footer a {
+      color: #d1d1d1;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .social-icons a {
+      color: white;
+      font-size: 20px;
+      margin: 0 10px;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #ffd700;
+      transform: scale(1.2);
+    }
+
+    @media (max-width: 768px) {
+      .title {
+        font-size: 22px;
+        margin-top: 10px;
+      }
+
+      .logo {
+        height: 45px;
+      }
+
+      .overlay {
+        font-size: 18px;
+        padding: 8px 12px;
+        bottom: 20px;
+        left: 20px;
+      }
+
+      .carousel-item img {
+        height: 70vh;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <div class="left">
+      <img src="Destinations/Photos/logo.jpg" alt="Logo" class="logo" />
+      <h1 class="title">Incredible India</h1>
+    </div>
+
+    <nav class="navbar navbar-expand-md bg-transparent">
+      <div class="container-fluid justify-content-end">
+        <button class="navbar-toggler text-white border-white" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="destination.html">Destination</a></li>
+            <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <div class="slider-container">
+    <img src="Destinations/Photos/des/Brihdeshwar/1.jpg" class="slide active" />
+    <img src="Destinations/Photos/des/Brihdeshwar/2.jpg" class="slide" />
+    <img src="Destinations/Photos/des/Brihdeshwar/3.jpg" class="slide" />
+    <img src="Destinations/Photos/des/Brihdeshwar/4.jpg" class="slide" />
+  </div>
+
+  <div class="content-box">
+  <h2>Brihadeeswarar Temple, Thanjavur</h2>
+  <hr>
+  <p>
+    The Brihadeeswarar Temple, also known as Peruvudaiyar Kovil or the Big Temple, is one of India’s most magnificent architectural masterpieces located in Thanjavur, Tamil Nadu. Built during the reign of Raja Raja Chola I in 1010 AD, this UNESCO World Heritage Site stands as a tribute to the artistic and engineering brilliance of the Chola Empire. Dedicated to Lord Shiva, the temple’s massive structure and towering vimana (shrine tower) rise over 66 meters, making it one of the tallest temples in the world.
+  </p>
+
+  <p>
+    Constructed entirely out of granite, the temple is remarkable for its precision, symmetry, and the fact that no binding materials like mortar were used. The main sanctum houses a gigantic Shiva Lingam, while its towering Nandi (bull) statue—carved from a single stone—guards the entrance. Intricate frescoes and Chola inscriptions adorn the walls, narrating stories of devotion, conquest, and the vibrant culture of the era. The temple’s architecture perfectly aligns with solar and cosmic principles, showcasing ancient scientific knowledge.
+  </p>
+
+  <p>
+    Over a thousand years old, Brihadeeswarar Temple remains a living center of faith and spirituality. Daily rituals and festivals attract devotees and visitors from around the world, drawn by its grandeur and peaceful aura. It is not only an architectural marvel but also a symbol of India’s rich heritage and unbroken spiritual tradition—an enduring testament to the Cholas’ vision and craftsmanship.
+  </p>
+
+  <hr>
+  <h3>Visitor Information</h3>
+  <ul style="font-size: 17px; line-height: 1.8;">
+    <li><strong>📍 Location:</strong> Thanjavur, Tamil Nadu, India</li>
+    <li><strong>🗓️ Best Time to Visit:</strong> October to March (pleasant weather and temple festivals)</li>
+    <li><strong>🕐 Temple Timings:</strong> 
+      <ul>
+        <li>Morning: 6:00 AM – 12:30 PM</li>
+        <li>Evening: 4:00 PM – 8:30 PM</li>
+      </ul>
+    </li>
+    <li><strong>💰 Entry Fee:</strong> Free (special darshan ₹10 – ₹50)</li>
+    <li><strong>📷 Photography:</strong> Allowed in outer premises; restricted inside the sanctum</li>
+    <li><strong>🚗 How to Reach:</strong>
+      <ul>
+        <li><b>By Air:</b> Nearest airport – Tiruchirapalli International Airport (60 km)</li>
+        <li><b>By Train:</b> Thanjavur Railway Station (5 km from temple)</li>
+        <li><b>By Road:</b> Well-connected by buses and taxis from Chennai, Madurai, Trichy</li>
+      </ul>
+    </li>
+    <li><strong>🕒 Recommended Visit Duration:</strong> 2 to 3 hours</li>
+    <li><strong>💸 Approx. Budget:</strong> ₹1,000 – ₹2,000 per person (includes local travel & food)</li>
+    <li><strong>🎉 Major Festivals:</strong> Maha Shivaratri, Navaratri, and annual Chithirai festival (April–May)</li>
+    <li><strong>🍲 Nearby Food Spots:</strong> Sree Ariya Bhavan, Vasantha Bhavan (for authentic South Indian meals)</li>
+    <li><strong>🏨 Nearby Stays:</strong> Hotel Gnanam, Sangam Hotel, and Hotel Victoriyah</li>
+  </ul>
+
+  <hr>
+  <h3>Travel Tips</h3>
+  <ul style="font-size: 17px; line-height: 1.8;">
+    <li>Wear comfortable cotton clothes; footwear is not allowed inside the temple.</li>
+    <li>Early morning or sunset time gives the best light for photography.</li>
+    <li>Carry a water bottle, especially during summer months.</li>
+    <li>Respect local customs and temple decorum while visiting.</li>
+  </ul>
+</div>
+
+
+
+  <script>
+    let slides = document.querySelectorAll('.slide');
+    let idx = 0;
+    let speed = 3000;
+
+    setInterval(() => {
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      idx = (idx + 1) % slides.length;
+    }, speed);
+  </script>
+
+  <!-- 🌟 FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-4 mb-4">
+          <h5>About Incredible India</h5>
+          <p>Explore the diverse culture, heritage, and natural beauty of India. From mountains to beaches, India has it
+            all waiting for you to discover!</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="destination.html">Destinations</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Follow Us</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-light" />
+      <p class="mb-0">&copy; 2025 Incredible India | Designed with ❤️ by Vinayak Lakhtariya</p>
+    </div>
+  </footer>
+
+  <!-- 🔼 SCROLL-TO-TOP BUTTON -->
+  <button id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+  <style>
+    /* 🔼 SCROLL BUTTON STYLING */
+    #scrollTopBtn {
+      display: none;
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 999;
+      background-color: #ffb703;
+      color: white;
+      border: none;
+      outline: none;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      font-size: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    #scrollTopBtn:hover {
+      background-color: #fb8500;
+      transform: scale(1.1);
+    }
+
+    footer {
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+
+  <script>
+    // 🔼 Show button when user scrolls down
+    window.onscroll = function () {
+      const btn = document.getElementById("scrollTopBtn");
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+
+    // 🔼 Smooth scroll to top
+    document.getElementById("scrollTopBtn").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>

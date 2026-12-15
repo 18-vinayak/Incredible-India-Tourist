@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Fort, Delhi | Incredible India</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding-top: 90px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  padding: 10px 30px;
+  background-color: rgba(0, 0, 0, 0.3);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  backdrop-filter: blur(6px);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+  width: 60px;
+  margin-right: 15px;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+}
+
+a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar-nav .nav-link {
+  color: white !important;
+  font-size: 18px;
+  margin-left: 20px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  text-shadow: 2px 2px 5px black;
+  transform: scale(1.05);
+}
+
+/* Slider Section */
+.slider-container {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  height: 800px;
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  display: none;
+  object-fit: cover;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  display: block;
+}
+
+/* Content Box */
+.content-box {
+  max-width: 900px;
+  background: white;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+h2 {
+  color: black;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+ul.info-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul.info-list li {
+  background: #f0f8ff;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border-left: 5px solid #ffb703;
+  border-radius: 6px;
+}
+
+ul.info-list strong {
+  color: #1b263b;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #0d1b2a, #1b263b, #0d1b2a);
+  color: white;
+  padding: 40px 0 20px 0;
+  text-align: center;
+}
+
+footer h5 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+footer a {
+  color: #d1d1d1;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffd700;
+  transform: scale(1.2);
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <div class="left">
+      <img src="Destinations/Photos/logo.jpg" alt="Logo" class="logo" />
+      <h1 class="title">Incredible India</h1>
+    </div>
+
+    <nav class="navbar navbar-expand-md bg-transparent">
+      <div class="container-fluid justify-content-end">
+        <button class="navbar-toggler text-white border-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="destination.html">Destination</a></li>
+            <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <div class="slider-container">
+    <img src="Destinations/Photos/des/Redfort/1.jpg" class="slide active" />
+    <img src="Destinations/Photos/des/Redfort/2.jpg" class="slide" />
+    <img src="Destinations/Photos/des/Redfort/3.jpg" class="slide" />
+    <img src="Destinations/Photos/des/Redfort/4.jpg" class="slide" />
+  </div>
+
+  <div class="content-box">
+    <h2>Red Fort, Delhi</h2>
+    <hr>
+    <p>
+      The Red Fort, or Lal Qila, stands as a magnificent symbol of India’s history and resilience. Built in 1638 by the Mughal Emperor Shah Jahan, the fort served as the royal residence for nearly 200 years. Constructed with striking red sandstone, it is one of the finest examples of Mughal architecture and was declared a UNESCO World Heritage Site in 2007.
+    </p>
+    <p>
+      The fort’s massive walls stretch over 2.5 kilometers, enclosing grand structures like the Diwan-i-Aam (Hall of Public Audience), Diwan-i-Khas (Hall of Private Audience), and the Rang Mahal, known for its intricate mirror work. The elegant blend of Persian, Timurid, and Indian design reflects the artistic brilliance of the Mughal era. The iconic Lahori Gate serves as the main entrance, leading to the bustling Chatta Chowk bazaar.
+    </p>
+    <p>
+      Today, the Red Fort holds immense national importance as the site where India’s Prime Minister hoists the tricolor every Independence Day. The evening light and sound show, narrating its rich history, captivates visitors from around the world. Beyond being an architectural marvel, the Red Fort remains a timeless emblem of India’s freedom, culture, and enduring legacy.
+    </p>
+
+    <h3 class="mt-4">Visitor Information</h3>
+    <ul class="info-list">
+      <li><strong>📍 Location:</strong> Netaji Subhash Marg, Chandni Chowk, New Delhi</li>
+      <li><strong>🕒 Timings:</strong> 9:30 AM – 4:30 PM (Closed on Mondays)</li>
+      <li><strong>💸 Entry Fee:</strong> ₹35 (Indian Citizens), ₹500 (Foreigners)</li>
+      <li><strong>🎟️ Light & Sound Show:</strong> ₹80 (Adults), ₹30 (Children)</li>
+      <li><strong>🗓️ Best Time to Visit:</strong> October to March (Pleasant winter weather)</li>
+      <li><strong>⏳ Average Visit Duration:</strong> 2–3 hours</li>
+      <li><strong>🚇 Nearest Metro Station:</strong> Lal Qila (Violet Line)</li>
+      <li><strong>💰 Approx. Expense:</strong> ₹300–₹800 (including food & local travel)</li>
+      <li><strong>🍴 Nearby Food Spots:</strong> Karim’s, Al Jawahar, Paranthe Wali Gali (Chandni Chowk)</li>
+      <li><strong>💡 Travel Tip:</strong> Visit early morning or around 4 PM for best lighting and smaller crowds.</li>
+    </ul>
+  </div>
+
+  <script>
+    let slides = document.querySelectorAll('.slide');
+    let idx = 0;
+    let speed = 3000;
+    setInterval(() => {
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      idx = (idx + 1) % slides.length;
+    }, speed);
+  </script>
+
+  <footer>
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-4 mb-4">
+          <h5>About Incredible India</h5>
+          <p>Explore the diverse culture, heritage, and natural beauty of India. From mountains to beaches, India has it all waiting for you to discover!</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="destination.html">Destinations</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Follow Us</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-light" />
+      <p class="mb-0">&copy; 2025 Incredible India | Designed with ❤️ by Vinayak Lakhtariya</p>
+    </div>
+  </footer>
+
+  <button id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+  <style>
+    #scrollTopBtn {
+      display: none;
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 999;
+      background-color: #ffb703;
+      color: white;
+      border: none;
+      outline: none;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      font-size: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    #scrollTopBtn:hover {
+      background-color: #fb8500;
+      transform: scale(1.1);
+    }
+  </style>
+
+  <script>
+    window.onscroll = function () {
+      const btn = document.getElementById("scrollTopBtn");
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+    document.getElementById("scrollTopBtn").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>

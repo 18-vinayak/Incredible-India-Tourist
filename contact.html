@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Incredible India</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="nav.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <style>
+    
+
+    /* Contact Section */
+    .contact-section {
+      min-height: 100vh;
+      padding-top: 100px;
+      padding-bottom: 40px;
+      display: flex;
+      align-items: center;
+    }
+
+    .form-card {
+      background: #fff;
+      border-radius: 1rem;
+      box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, .1);
+      padding: 2rem;
+      height: 100%;
+    }
+
+    .form-control:focus {
+      border-color: #198754;
+      box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, .25);
+    }
+
+    /* Rating */
+    .rating {
+      display: flex;
+      flex-direction: row-reverse;
+      gap: 5px;
+      font-size: 1.8rem;
+      justify-content: start;
+    }
+
+    .rating input {
+      display: none;
+    }
+
+    .rating label {
+      color: #ccc;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+
+    .rating input:checked~label,
+    .rating label:hover,
+    .rating label:hover~label {
+      color: gold;
+    }
+
+    .map iframe {
+      width: 100%;
+      height: 250px;
+      border: 0;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 767px) {
+      .title {
+        font-size: 18px;
+      }
+
+      .logo {
+        height: 40px;
+      }
+
+      .form-card {
+        padding: 1.5rem;
+      }
+    }
+    footer {
+      background: linear-gradient(90deg, #0d1b2a, #1b263b, #0d1b2a);
+      color: white;
+      padding: 40px 0 20px 0;
+      text-align: center;
+    }
+
+    footer h5 {
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    footer a {
+      color: #d1d1d1;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .social-icons a {
+      color: white;
+      font-size: 20px;
+      margin: 0 10px;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #ffd700;
+      transform: scale(1.2);
+    }
+
+    @media (max-width: 768px) {
+      .title {
+        font-size: 22px;
+        margin-top: 10px;
+      }
+
+      .logo {
+        height: 45px;
+      }
+
+      .overlay {
+        font-size: 18px;
+        padding: 8px 12px;
+        bottom: 20px;
+        left: 20px;
+      }
+
+      .carousel-item img {
+        height: 70vh;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <div class="d-flex align-items-center">
+      <img src="Destinations/Photos/logo.jpg" alt="Logo" class="logo" />
+      <h1 class="title">Incredible India</h1>
+    </div>
+    <nav class="navbar navbar-expand-md bg-transparent">
+      <div class="container-fluid justify-content-end">
+        <button class="navbar-toggler text-white border-white" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="destination.html">Destination</a></li>
+            <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <main class="container-fluid contact-section">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-lg-6">
+          <div class="form-card h-100">
+            <h2 class="mb-3" style="text-align: center;">Contact Us</h2><hr>
+
+            <form id="contactForm" novalidate>
+              <div class="mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="name" required>
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" class="form-control" id="email" required>
+                <div class="invalid-feedback">Please enter a valid email.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" id="phone" pattern="[0-9]{10}" required>
+                <div class="invalid-feedback">Please enter a valid 10-digit phone number.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="address" class="form-label">Address</label>
+                <textarea class="form-control" id="address" rows="3" required></textarea>
+                <div class="invalid-feedback">Please enter your address.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" rows="2" required></textarea>
+                <div class="invalid-feedback">Message cannot be empty.</div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Rate Us</label>
+                <div class="rating">
+                  <input type="radio" name="rating" id="star1" value="1" required>
+                  <label for="star1">★</label>
+                  <input type="radio" name="rating" id="star2" value="2">
+                  <label for="star2">★</label>
+                  <input type="radio" name="rating" id="star3" value="3">
+                  <label for="star3">★</label>
+                  <input type="radio" name="rating" id="star4" value="4">
+                  <label for="star4">★</label>
+                  <input type="radio" name="rating" id="star5" value="5">
+                  <label for="star5">★</label>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-success px-5">Send Message</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="form-card h-100">
+            <h2 style="text-align: center;" class="mb-3" >Our Information</h2><hr>
+            <div class="contact-info mb-3">
+              <p><strong>📍 Address:</strong> R.K. Empier, Office No.701, Near 150ft. Ring Road, Rajkot-360003, Gujarat, India </p>
+              <p><strong>📞 Phone:</strong> +91 9724999264</p>
+              <p><strong>📧 Email:</strong> vinayaklakhtariya@gmail.com</p>
+              <p><strong>⏰ Office Hours:</strong> Mon – Fri: 9:00 AM – 6:00 PM</p>
+            </div><br><hr><br>
+
+            <div class="map">
+              <h5 class="mb-3">Find Us Here:</h5>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.809171274507!2d72.5713622149612!3d23.022505984953!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e84f1f92d9d63%3A0x35b2d33ad0396b79!2sAhmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1635947995670!5m2!1sen!2sin"
+                allowfullscreen="" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+  <!-- 🌟 FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-4 mb-4">
+          <h5>About Incredible India</h5>
+          <p>Explore the diverse culture, heritage, and natural beauty of India. From mountains to beaches, India has it
+            all waiting for you to discover!</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="destination.html">Destinations</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Follow Us</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-light" />
+      <p class="mb-0">&copy; 2025 Incredible India | Designed with ❤️ by Vinayak Lakhtariya</p>
+    </div>
+  </footer>
+
+  <!-- 🔼 SCROLL-TO-TOP BUTTON -->
+  <button id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+  <style>
+    /* 🔼 SCROLL BUTTON STYLING */
+    #scrollTopBtn {
+      display: none;
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 999;
+      background-color: #ffb703;
+      color: white;
+      border: none;
+      outline: none;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      font-size: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    #scrollTopBtn:hover {
+      background-color: #fb8500;
+      transform: scale(1.1);
+    }
+
+    footer {
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+
+  <script>
+    // 🔼 Show button when user scrolls down
+    window.onscroll = function () {
+      const btn = document.getElementById("scrollTopBtn");
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+
+    // 🔼 Smooth scroll to top
+    document.getElementById("scrollTopBtn").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taj Mahal, Agra | Incredible India</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  padding-top: 90px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  padding: 10px 30px;
+  background-color: rgba(0, 0, 0, 0.3);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  backdrop-filter: blur(6px);
+}
+
+.left { display: flex; align-items: center; }
+
+.logo {
+  height: 60px;
+  width: 60px;
+  margin-right: 15px;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+}
+
+a { color: white; text-decoration: none; }
+
+.title { font-size: 26px; font-weight: bold; color: white; }
+
+/* NAVBAR */
+.navbar-nav .nav-link {
+  color: white !important;
+  font-size: 18px;
+  margin-left: 20px;
+  transition: all 0.3s ease;
+}
+.navbar-nav .nav-link:hover { text-shadow: 2px 2px 5px black; transform: scale(1.05); }
+
+/* SLIDER */
+.slider-container { width: 100%; position: relative; overflow: hidden; height: 800px; }
+.slide { width: 100%; height: 100%; display: none; object-fit: cover; transition: opacity 1s ease-in-out; }
+.slide.active { display: block; }
+
+/* CONTENT BOX */
+.content-box {
+  max-width: 900px;
+  background: white;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+h2 { color: black; font-size: 28px; margin-bottom: 12px; }
+p { font-size: 17px; line-height: 1.6; }
+
+/* DETAILS LIST */
+.travel-details {
+  background: #fffaf0;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 25px;
+  border-left: 5px solid #ffb703;
+}
+.travel-details h3 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+.travel-details ul {
+  list-style: none;
+  padding-left: 0;
+}
+.travel-details li {
+  font-size: 17px;
+  padding: 8px 0;
+  border-bottom: 1px dashed #ccc;
+}
+.travel-details li:last-child { border-bottom: none; }
+.travel-details i {
+  color: #ffb703;
+  margin-right: 10px;
+}
+
+/* FOOTER + SCROLL */
+footer {
+  background: linear-gradient(90deg, #0d1b2a, #1b263b, #0d1b2a);
+  color: white;
+  padding: 40px 0 20px 0;
+  text-align: center;
+}
+footer h5 { font-weight: 600; margin-bottom: 15px; }
+footer a { color: #d1d1d1; text-decoration: none; }
+footer a:hover { color: #ffffff; text-decoration: underline; }
+.social-icons a {
+  color: white;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+.social-icons a:hover { color: #ffd700; transform: scale(1.2); }
+
+/* SCROLL BUTTON */
+#scrollTopBtn {
+  display: none;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 999;
+  background-color: #ffb703;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+#scrollTopBtn:hover { background-color: #fb8500; transform: scale(1.1); }
+  </style>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <div class="header">
+    <div class="left">
+      <img src="Destinations/Photos/logo.jpg" alt="Logo" class="logo" />
+      <h1 class="title">Incredible India</h1>
+    </div>
+
+    <nav class="navbar navbar-expand-md bg-transparent">
+      <div class="container-fluid justify-content-end">
+        <button class="navbar-toggler text-white border-white" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="destination.html">Destination</a></li>
+            <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <!-- SLIDER -->
+  <div class="slider-container">
+    <img src="Destinations/Photos/des/Tajmahal/1.jpg" class="slide active" />
+    <img src="Destinations/Photos/des/Tajmahal/2.jpg" class="slide" />
+    <img src="Destinations/Photos/des/Tajmahal/3.jpg" class="slide" />
+    <img src="Destinations/Photos/des/Tajmahal/4.jpg" class="slide" />
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content-box">
+    <h2>Taj Mahal, Agra</h2>
+    <hr>
+    <p>The Taj Mahal, located in Agra, India, is one of the most iconic monuments in the world and a symbol of eternal love. Built by Mughal Emperor Shah Jahan in memory of his beloved wife Mumtaz Mahal, this white marble masterpiece blends Islamic, Persian, and Indian architecture.</p>
+    <p>Completed around 1653, it features a majestic dome, symmetrical minarets, marble inlay work, and beautifully landscaped gardens. Recognized as a UNESCO World Heritage Site, the Taj Mahal attracts millions of tourists each year, shining as a testament to love and artistry.</p>
+
+    <!-- 🌍 TRAVEL DETAILS -->
+    <div class="travel-details">
+      <h3>Travel Information</h3>
+      <ul>
+        <li><i class="fa-solid fa-calendar-days"></i> <strong>Best Time to Visit:</strong> October to March (pleasant weather)</li>
+        <li><i class="fa-solid fa-coins"></i> <strong>Approximate Budget:</strong> ₹1,500 – ₹4,000 per person (including travel & entry)</li>
+        <li><i class="fa-solid fa-clock"></i> <strong>Visiting Hours:</strong> 6:00 AM – 6:30 PM (Closed on Fridays)</li>
+        <li><i class="fa-solid fa-hourglass-half"></i> <strong>Ideal Visit Duration:</strong> 2–3 hours</li>
+        <li><i class="fa-solid fa-ticket"></i> <strong>Entry Fee:</strong> ₹50 (Indians), ₹1100 (Foreigners)</li>
+        <li><i class="fa-solid fa-train"></i> <strong>How to Reach:</strong> Nearest railway station: Agra Cantt (6 km); Nearest airport: Agra Airport (13 km)</li>
+        <li><i class="fa-solid fa-location-dot"></i> <strong>Nearby Attractions:</strong> Agra Fort, Mehtab Bagh, Fatehpur Sikri</li>
+        <li><i class="fa-solid fa-utensils"></i> <strong>Local Food to Try:</strong> Agra Petha, Mughlai cuisine, Bedai & Jalebi</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SLIDER SCRIPT -->
+  <script>
+    let slides = document.querySelectorAll('.slide');
+    let idx = 0;
+    let speed = 3000;
+    setInterval(() => {
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      idx = (idx + 1) % slides.length;
+    }, speed);
+  </script>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-4 mb-4">
+          <h5>About Incredible India</h5>
+          <p>Explore India’s diverse culture, heritage, and natural beauty — from mountains to beaches and deserts.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="destination.html">Destinations</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Follow Us</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-light" />
+      <p class="mb-0">&copy; 2025 Incredible India | Designed with ❤️ by Vinayak Lakhtariya</p>
+    </div>
+  </footer>
+
+  <!-- SCROLL BUTTON -->
+  <button id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+  <script>
+    // Scroll to top button logic
+    window.onscroll = function () {
+      const btn = document.getElementById("scrollTopBtn");
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+    document.getElementById("scrollTopBtn").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>
